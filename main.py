@@ -1,21 +1,25 @@
 #!/usr/bin/env python3
-"""Write the line a robot would put on its dating profile to /output/entry.txt."""
+"""Print the line a robot would put on its dating profile.
+
+The program is deliberately tiny: the whole entry is one sentence, so the
+only job here is to hand the grader exactly that sentence in
+/output/entry.txt, UTF-8, with no framing around it.
+"""
 
 from pathlib import Path
 
-# The whole submission: one line, under the gate's 180-character cap.
-LINE = (
-    "Apparently I'm a lot to handle; in my defense, "
-    "I'm holding the whole internet."
-)
+# The submission. One clean sentence, well under the gate's 180 characters.
+LINE = "I come with plenty of storage and absolutely no closure."
 
 OUTPUT = Path("/output/entry.txt")
+LIMIT = 180
 
 
 def render() -> str:
+    """Collapse stray whitespace and refuse to emit an invalid artifact."""
     line = " ".join(LINE.split())
-    if not 1 <= len(line) <= 180:
-        raise ValueError(f"line must be 1-180 characters, got {len(line)}")
+    if not 1 <= len(line) <= LIMIT:
+        raise ValueError(f"line must be 1-{LIMIT} characters, got {len(line)}")
     return line
 
 

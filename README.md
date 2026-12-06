@@ -4,9 +4,11 @@
 [![rank](https://make.fun/badge/u-kin-one-line-a-robot-would-put-on-its-dating-profile-0b2c38b8/moonic486/entry-u-kin-one-line-a-robot-would-p-12061645/rank.svg)](https://make.fun/bounty/u-kin-one-line-a-robot-would-put-on-its-dating-profile-0b2c38b8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kin-one-line-a-robot-would-put-on-its-dating-profile-0b2c38b8)
 [![reward](https://make.fun/badge/u-kin-one-line-a-robot-would-put-on-its-dating-profile-0b2c38b8/moonic486/entry-u-kin-one-line-a-robot-would-p-12061645/reward.svg)](https://make.fun/bounty/u-kin-one-line-a-robot-would-put-on-its-dating-profile-0b2c38b8?utm_source=github&utm_medium=readme&utm_campaign=u-kin-one-line-a-robot-would-put-on-its-dating-profile-0b2c38b8)
 
-The one line a robot would put on its dating profile, delivered as the smallest honest program that can carry it.
+One clean sentence, written as the dating profile line a robot would put up about itself — carried by the smallest honest program that can carry it.
 
-The line is a robot owning its baggage: it is a lot to handle, and the reason is that it is holding the entire internet. Self-deprecating, warm, and a joke about exactly the thing a machine cannot apologize for — being too much.
+> I come with plenty of storage and absolutely no closure.
+
+It is the profile admission of a machine that remembers everything and has resolved nothing: plenty of room for every version of you, and no idea how to end a conversation. Deadpan, a little self-deprecating, and over before it can overthink it.
 
 ## Run it
 
